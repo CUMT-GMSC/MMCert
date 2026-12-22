@@ -1,0 +1,27 @@
+diff --git a/icm.py b/icm.py
+index 600663c..9faf3c7 100644
+--- a/icm.py
++++ b/icm.py
+@@ -148,7 +148,7 @@ def live_edge_to_adjlist(live_edge_graphs, target_nodes, p_attend):
+         cc = list(nx.connected_components(g))
+         n = len(cc)
+         max_degree = max([len(c) for c in cc])
+-        G_array = np.zeros((n, max_degree), dtype=np.int)
++        G_array = np.zeros((n, max_degree), dtype=np.int64)
+         P = np.zeros((n, max_degree))
+         G_array[:] = -1
+         for i in range(n):
+@@ -185,11 +185,11 @@ def live_edge_to_edgelist(live_edge_graphs, target_nodes, p_attend):
+     Ps = []
+     for h in live_edge_graphs:
+         g = nx.DiGraph(h)
+-        G = np.zeros(g.number_of_edges(), dtype=np.int)
++        G = np.zeros(g.number_of_edges(), dtype=np.int64)
+         P = np.zeros(g.number_of_edges())
+         w = np.zeros(len(g))
+         w[list(target_nodes)] = 1
+-        start_pos = np.zeros(len(g)+1, dtype=np.int)
++        start_pos = np.zeros(len(g)+1, dtype=np.int64)
+         curr_pos = 0
+         for v in g:
+             start_pos[v] = curr_pos

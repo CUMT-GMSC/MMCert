@@ -1,0 +1,2 @@
+dataset,instance,attribute,k,theta_tag,run,m,source,seed_nodes,D,D_rup,F_up,F_low,L,F_eval,pool
+email,-,department,20,40k,0,18,LS(Becker-MWU),2;5;13;17;40;62;82;86;96;107;121;160;166;211;233;269;377;434;498;971,0.32235,0.32235,0.32235,0.32035,0.3071476,0.3234,75

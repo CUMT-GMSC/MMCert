@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+pubmed,-,class,20,40k,0,U-decomp,-,0.084925,0.119965,0.084925,0.077676,0.072703
+pubmed,-,class,20,40k,1,U-decomp,-,0.089150,0.121858,0.089150,0.081723,0.074570
+pubmed,-,class,20,40k,2,U-decomp,-,0.083401,0.116152,0.083401,0.076218,0.071491
+pubmed,-,class,20,40k,3,U-decomp,-,0.084238,0.119161,0.084238,0.077019,0.072331
+pubmed,-,class,20,40k,4,U-decomp,-,0.084306,0.120199,0.084306,0.077084,0.072790

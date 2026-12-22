@@ -1,0 +1,332 @@
+dataset,instance,attribute,k,theta_tag,status,reason,seconds,rows_solutions
+AVC,spa_500_0,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",31.7,160
+AVC,spa_500_0,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",76.8,170
+AVC,spa_500_0,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",135.9,160
+AVC,spa_500_0,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",308.7,160
+AVC,spa_500_0,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",45.4,160
+AVC,spa_500_0,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",106.8,170
+AVC,spa_500_0,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",185.6,160
+AVC,spa_500_0,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",427.6,160
+AVC,spa_500_0,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",57.0,160
+AVC,spa_500_0,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",133.6,170
+AVC,spa_500_0,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",242.8,160
+AVC,spa_500_0,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",605.7,160
+AVC,spa_500_0,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",106.7,160
+AVC,spa_500_0,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",244.2,170
+AVC,spa_500_0,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",353.9,160
+AVC,spa_500_0,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",787.3,160
+AVC,spa_500_0,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",29.6,160
+AVC,spa_500_0,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",64.0,170
+AVC,spa_500_0,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",111.0,160
+AVC,spa_500_0,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",254.4,160
+AVC,spa_500_0,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",131.0,160
+AVC,spa_500_0,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",210.0,170
+AVC,spa_500_0,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",320.1,160
+AVC,spa_500_0,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",630.9,160
+AVC,spa_500_1,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",32.3,160
+AVC,spa_500_1,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",76.4,170
+AVC,spa_500_1,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",123.2,160
+AVC,spa_500_1,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",302.0,160
+AVC,spa_500_1,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",44.5,160
+AVC,spa_500_1,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",105.7,170
+AVC,spa_500_1,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",177.7,160
+AVC,spa_500_1,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",426.0,160
+AVC,spa_500_1,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",76.6,160
+AVC,spa_500_1,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",178.5,170
+AVC,spa_500_1,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",294.0,160
+AVC,spa_500_1,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",632.0,160
+AVC,spa_500_1,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",85.4,160
+AVC,spa_500_1,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",184.3,170
+AVC,spa_500_1,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",367.5,160
+AVC,spa_500_1,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",941.2,160
+AVC,spa_500_1,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",28.5,160
+AVC,spa_500_1,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",63.8,170
+AVC,spa_500_1,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",101.8,160
+AVC,spa_500_1,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",235.9,160
+AVC,spa_500_1,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",141.1,160
+AVC,spa_500_1,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",245.7,170
+AVC,spa_500_1,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",331.9,160
+AVC,spa_500_1,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",642.9,160
+AVC,spa_500_0,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",104.7,170
+AVC,spa_500_0,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",155.4,170
+AVC,spa_500_0,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",202.2,170
+AVC,spa_500_0,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",371.0,170
+AVC,spa_500_0,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",99.9,170
+AVC,spa_500_0,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",408.2,170
+AVC,spa_500_1,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",109.0,170
+AVC,spa_500_1,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",153.7,170
+AVC,spa_500_1,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",258.2,170
+AVC,spa_500_1,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",342.4,170
+AVC,spa_500_1,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",99.4,170
+AVC,spa_500_1,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",426.6,170
+AVC,spa_500_2,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",104.9,170
+AVC,spa_500_2,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",156.1,170
+AVC,spa_500_2,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",205.0,170
+AVC,spa_500_2,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",341.5,170
+AVC,spa_500_2,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",103.7,170
+AVC,spa_500_2,region_min5,-,40k,skipped,validity check failed: worst-group cov 0.0000 < 0.02,5.2,0
+AVC,spa_500_3,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",104.9,170
+AVC,spa_500_3,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",147.1,170
+AVC,spa_500_3,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",152.3,170
+AVC,spa_500_3,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",349.0,170
+AVC,spa_500_3,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",100.6,170
+AVC,spa_500_3,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",398.5,170
+AVC,spa_500_4,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",101.0,170
+AVC,spa_500_4,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",142.8,170
+AVC,spa_500_4,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",245.3,170
+AVC,spa_500_4,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",335.6,170
+AVC,spa_500_4,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",98.0,170
+AVC,spa_500_4,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",426.5,170
+AVC,spa_500_5,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",106.2,170
+AVC,spa_500_5,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",154.2,170
+AVC,spa_500_5,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",189.6,170
+AVC,spa_500_5,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",328.9,170
+AVC,spa_500_5,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",100.0,170
+AVC,spa_500_5,region_min5,-,40k,skipped,validity check failed: worst-group cov 0.0000 < 0.02,5.3,0
+AVC,spa_500_6,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",101.2,170
+AVC,spa_500_6,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",143.3,170
+AVC,spa_500_6,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",141.0,170
+AVC,spa_500_6,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",337.3,170
+AVC,spa_500_6,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",99.8,170
+AVC,spa_500_6,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",370.9,170
+AVC,spa_500_7,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",87.8,170
+AVC,spa_500_7,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",129.0,170
+AVC,spa_500_7,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",164.6,170
+AVC,spa_500_7,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",285.6,170
+AVC,spa_500_7,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",82.2,170
+AVC,spa_500_7,region_min5,-,40k,skipped,validity check failed: worst-group cov 0.0195 < 0.02,4.8,0
+AVC,spa_500_8,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",90.8,170
+AVC,spa_500_8,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",125.3,170
+AVC,spa_500_8,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",164.3,170
+AVC,spa_500_8,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",294.8,170
+AVC,spa_500_8,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",83.9,170
+AVC,spa_500_8,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",391.9,170
+AVC,spa_500_9,gender,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",86.8,170
+AVC,spa_500_9,status,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",126.9,170
+AVC,spa_500_9,ethnicity,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",124.7,170
+AVC,spa_500_9,age,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",280.5,170
+AVC,spa_500_9,region,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",82.2,170
+AVC,spa_500_9,region_min5,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",340.5,170
+AVC,spa_500_2,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",25.4,160
+AVC,spa_500_2,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",59.9,170
+AVC,spa_500_2,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",113.8,160
+AVC,spa_500_2,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",268.8,160
+AVC,spa_500_2,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",38.0,160
+AVC,spa_500_2,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",89.2,170
+AVC,spa_500_2,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",161.8,160
+AVC,spa_500_2,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",397.6,160
+AVC,spa_500_2,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",61.5,160
+AVC,spa_500_2,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",147.0,170
+AVC,spa_500_2,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",272.9,160
+AVC,spa_500_2,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",648.5,160
+AVC,spa_500_2,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",98.7,160
+AVC,spa_500_2,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",235.0,170
+AVC,spa_500_2,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",425.9,160
+AVC,spa_500_2,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",1030.9,160
+AVC,spa_500_2,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",30.3,160
+AVC,spa_500_2,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",73.8,170
+AVC,spa_500_2,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",127.8,160
+AVC,spa_500_2,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",284.5,160
+AVC,spa_500_2,region_min5,-,4k,skipped,validity check failed: worst-group cov 0.0000 < 0.02,7.1,0
+AVC,spa_500_3,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",33.7,160
+AVC,spa_500_3,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",76.7,170
+AVC,spa_500_3,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",139.1,160
+AVC,spa_500_3,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",349.1,160
+AVC,spa_500_3,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",44.9,160
+AVC,spa_500_3,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",87.1,170
+AVC,spa_500_3,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",152.9,160
+AVC,spa_500_3,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",369.7,160
+AVC,spa_500_3,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",36.7,160
+AVC,spa_500_3,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",91.4,170
+AVC,spa_500_3,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",191.3,160
+AVC,spa_500_3,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",457.3,160
+AVC,spa_500_3,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",104.2,160
+AVC,spa_500_3,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",242.9,170
+AVC,spa_500_3,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",414.5,160
+AVC,spa_500_3,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",1022.7,160
+AVC,spa_500_3,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",29.7,160
+AVC,spa_500_3,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",69.4,170
+AVC,spa_500_3,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",137.2,160
+AVC,spa_500_3,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",298.7,160
+AVC,spa_500_3,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",122.7,160
+AVC,spa_500_3,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",217.2,170
+AVC,spa_500_3,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",349.8,160
+AVC,spa_500_3,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",591.3,160
+AVC,spa_500_4,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",25.1,160
+AVC,spa_500_4,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",57.1,170
+AVC,spa_500_4,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",102.9,160
+AVC,spa_500_4,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",312.1,160
+AVC,spa_500_4,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",43.2,160
+AVC,spa_500_4,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",91.2,170
+AVC,spa_500_4,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",160.0,160
+AVC,spa_500_4,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",433.2,160
+AVC,spa_500_4,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",70.3,160
+AVC,spa_500_4,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",162.3,170
+AVC,spa_500_4,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",296.4,160
+AVC,spa_500_4,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",738.6,160
+AVC,spa_500_4,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",92.5,160
+AVC,spa_500_4,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",206.5,170
+AVC,spa_500_4,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",388.5,160
+AVC,spa_500_4,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",848.2,160
+AVC,spa_500_4,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",28.3,160
+AVC,spa_500_4,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",62.4,170
+AVC,spa_500_4,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",125.1,160
+AVC,spa_500_4,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",242.7,160
+AVC,spa_500_4,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",105.8,160
+AVC,spa_500_4,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",179.3,170
+AVC,spa_500_4,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",313.1,160
+AVC,spa_500_4,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",595.5,160
+AVC,spa_500_5,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",24.6,160
+AVC,spa_500_5,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",58.3,170
+AVC,spa_500_5,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",102.9,160
+AVC,spa_500_5,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",238.7,160
+AVC,spa_500_5,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",37.5,160
+AVC,spa_500_5,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",79.9,170
+AVC,spa_500_5,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",141.1,160
+AVC,spa_500_5,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",345.2,160
+AVC,spa_500_5,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",48.6,160
+AVC,spa_500_5,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",92.3,170
+AVC,spa_500_5,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",177.0,160
+AVC,spa_500_5,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",414.4,160
+AVC,spa_500_5,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",78.3,160
+AVC,spa_500_5,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",156.8,170
+AVC,spa_500_5,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",305.3,160
+AVC,spa_500_5,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",703.1,160
+AVC,spa_500_5,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",24.3,160
+AVC,spa_500_5,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",54.5,170
+AVC,spa_500_5,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",93.2,160
+AVC,spa_500_5,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",218.2,160
+AVC,spa_500_5,region_min5,-,4k,skipped,validity check failed: worst-group cov 0.0000 < 0.02,5.9,0
+AVC,spa_500_6,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",22.1,160
+AVC,spa_500_6,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",54.6,170
+AVC,spa_500_6,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",102.0,160
+AVC,spa_500_6,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",251.3,160
+AVC,spa_500_6,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",36.4,160
+AVC,spa_500_6,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",77.8,170
+AVC,spa_500_6,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",144.0,160
+AVC,spa_500_6,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",352.8,160
+AVC,spa_500_6,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",34.0,160
+AVC,spa_500_6,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",72.2,170
+AVC,spa_500_6,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",142.1,160
+AVC,spa_500_6,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",336.3,160
+AVC,spa_500_6,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",77.6,160
+AVC,spa_500_6,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",167.5,170
+AVC,spa_500_6,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",294.1,160
+AVC,spa_500_6,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",652.9,160
+AVC,spa_500_6,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",21.8,160
+AVC,spa_500_6,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",50.4,170
+AVC,spa_500_6,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",86.7,160
+AVC,spa_500_6,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",202.3,160
+AVC,spa_500_6,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",97.4,160
+AVC,spa_500_6,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",179.7,170
+AVC,spa_500_6,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",246.1,160
+AVC,spa_500_6,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",514.7,160
+AVC,spa_500_7,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",23.2,160
+AVC,spa_500_7,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",57.7,170
+AVC,spa_500_7,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",101.7,160
+AVC,spa_500_7,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",233.1,160
+AVC,spa_500_7,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",34.6,160
+AVC,spa_500_7,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",80.3,170
+AVC,spa_500_7,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",138.0,160
+AVC,spa_500_7,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",327.6,160
+AVC,spa_500_7,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",48.6,160
+AVC,spa_500_7,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",98.6,170
+AVC,spa_500_7,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",176.3,160
+AVC,spa_500_7,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",455.8,160
+AVC,spa_500_7,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",74.1,160
+AVC,spa_500_7,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",165.2,170
+AVC,spa_500_7,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",300.3,160
+AVC,spa_500_7,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",684.9,160
+AVC,spa_500_7,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",21.9,160
+AVC,spa_500_7,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",49.2,170
+AVC,spa_500_7,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",90.2,160
+AVC,spa_500_7,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",188.0,160
+AVC,spa_500_7,region_min5,-,4k,skipped,validity check failed: worst-group cov 0.0195 < 0.02,5.8,0
+AVC,spa_500_8,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",19.0,160
+AVC,spa_500_8,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",52.8,170
+AVC,spa_500_8,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",100.6,160
+AVC,spa_500_8,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",219.5,160
+AVC,spa_500_8,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",32.3,160
+AVC,spa_500_8,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",70.4,170
+AVC,spa_500_8,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",130.3,160
+AVC,spa_500_8,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",320.2,160
+AVC,spa_500_8,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",42.6,160
+AVC,spa_500_8,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",88.3,170
+AVC,spa_500_8,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",165.9,160
+AVC,spa_500_8,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",423.5,160
+AVC,spa_500_8,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",75.7,160
+AVC,spa_500_8,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",165.8,170
+AVC,spa_500_8,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",310.6,160
+AVC,spa_500_8,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",689.5,160
+AVC,spa_500_8,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",19.5,160
+AVC,spa_500_8,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",46.7,170
+AVC,spa_500_8,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",87.8,160
+AVC,spa_500_8,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",189.7,160
+AVC,spa_500_8,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",98.4,160
+AVC,spa_500_8,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",206.3,170
+AVC,spa_500_8,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",293.8,160
+AVC,spa_500_8,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",547.7,160
+AVC,spa_500_9,gender,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",22.4,160
+AVC,spa_500_9,gender,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",49.2,170
+AVC,spa_500_9,gender,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",95.2,160
+AVC,spa_500_9,gender,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",222.4,160
+AVC,spa_500_9,status,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",32.1,160
+AVC,spa_500_9,status,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",71.9,170
+AVC,spa_500_9,status,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",132.1,160
+AVC,spa_500_9,status,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",310.1,160
+AVC,spa_500_9,ethnicity,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",32.8,160
+AVC,spa_500_9,ethnicity,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",69.4,170
+AVC,spa_500_9,ethnicity,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",119.6,160
+AVC,spa_500_9,ethnicity,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",296.5,160
+AVC,spa_500_9,age,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",71.7,160
+AVC,spa_500_9,age,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",152.3,170
+AVC,spa_500_9,age,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",268.1,160
+AVC,spa_500_9,age,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",576.3,160
+AVC,spa_500_9,region,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",20.4,160
+AVC,spa_500_9,region,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",44.5,170
+AVC,spa_500_9,region,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",78.5,160
+AVC,spa_500_9,region,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",163.6,160
+AVC,spa_500_9,region_min5,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",103.0,160
+AVC,spa_500_9,region_min5,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",150.3,170
+AVC,spa_500_9,region_min5,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",237.1,160
+AVC,spa_500_9,region_min5,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams / Tsang-directed)",420.6,160
+GOW,-,checkin,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-naive-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",281.1,110
+GOW,-,checkin,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-naive-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",306.4,100
+GOW,-,checkin,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-naive-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",349.4,100
+GOW,-,checkin,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-naive-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",459.7,100
+GOW,-,checkin,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Fish-naive-myopic (failed: memory cap: RSS 6.1 GB > 6.0 GB); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",1862.0,100
+TWI,-,mature,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish-naive-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",3640.3,100
+TWI,-,mature,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish-naive-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",3544.2,100
+TWI,-,mature,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish-naive-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",3621.3,100
+TWI,-,mature,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish-naive-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",3697.5,100
+TWI,-,mature,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish (failed: timeout after 12.0 h); Fish-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Fish-naive-myopic (failed: system memory reserve breached twice (job RSS 5.8 GB, free < 0.8 GB; sec); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: memory cap: RSS 6.1 GB > 6.0 GB)",23494.1,100
+email,-,department,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",935.4,160
+email,-,department,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",1366.7,160
+email,-,department,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",2290.9,160
+email,-,department,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",3826.3,160
+email,-,department,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",7595.1,160
+lastfm,-,country,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams)",262.1,160
+lastfm,-,country,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h)",467.9,150
+lastfm,-,country,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h)",668.5,130
+lastfm,-,country,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h)",1373.3,130
+lastfm,-,country,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h)",1559.9,150
+pubmed,-,class,10,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB)",25.4,150
+pubmed,-,class,20,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: timeout after 40.0 h)",58.4,130
+pubmed,-,class,30,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: timeout after 40.0 h)",77.3,110
+pubmed,-,class,50,4k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: timeout after 40.0 h)",152.3,110
+pubmed,-,class,20,40k,done,"第二波(全部方法,含 Tsang / Tsang-authorparams); missing methods: Becker-MWU (failed: timeout after 12.0 h); Tsang (failed: memory cap: RSS 6.0 GB > 6.0 GB); Tsang-authorparams (failed: timeout after 40.0 h)",123.0,130
+FB,-,gender,10,4k,done,,102.9,160
+FB,-,gender,20,4k,done,,124.1,160
+FB,-,gender,30,4k,done,,202.0,160
+FB,-,gender,50,4k,done,,392.0,160
+FB,-,gender,20,40k,done,,652.4,160
+UCSC,-,status,10,4k,done,,454.1,160
+UCSC,-,status,20,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h),537.8,150
+UCSC,-,status,30,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h),676.9,130
+UCSC,-,status,50,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h); Tsang-authorparams (failed: timeout after 15.3 h),851.1,120
+UCSC,-,gender,10,4k,done,,235.8,160
+UCSC,-,gender,20,4k,done,,288.6,160
+UCSC,-,gender,30,4k,done,,395.6,160
+UCSC,-,gender,50,4k,done,missing methods: Tsang-authorparams (failed: timeout after 14.7 h),597.3,150
+UCSC,-,status,20,40k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h),2573.4,150
+UCSC,-,gender,20,40k,done,,1312.2,160

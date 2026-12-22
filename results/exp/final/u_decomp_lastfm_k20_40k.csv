@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+lastfm,-,country,20,40k,0,U-decomp,-,0.176864,0.347112,0.176864,0.166077,0.137598
+lastfm,-,country,20,40k,1,U-decomp,-,0.177872,0.346371,0.177872,0.167054,0.139079
+lastfm,-,country,20,40k,2,U-decomp,-,0.176325,0.338524,0.176325,0.165555,0.136820
+lastfm,-,country,20,40k,3,U-decomp,-,0.177634,0.343355,0.177634,0.166823,0.138061
+lastfm,-,country,20,40k,4,U-decomp,-,0.178074,0.346090,0.178074,0.167250,0.139637

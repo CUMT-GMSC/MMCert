@@ -1,0 +1,5 @@
+dataset,instance,attribute,k,theta_tag,status,reason,seconds,rows_solutions
+FB,-,gender,10,4k,done,,102.9,160
+FB,-,gender,20,4k,done,,124.1,160
+FB,-,gender,30,4k,done,,202.0,160
+FB,-,gender,50,4k,done,,392.0,160

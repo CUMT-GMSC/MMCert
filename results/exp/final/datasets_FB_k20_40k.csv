@@ -1,0 +1,2 @@
+dataset,instance,attribute,n,n_edges,avg_degree,directed,m,m_before_filter,min_group_size,max_group_size,mean_rr_size,validity_worst_cov_k20,validity_pass
+FB,-,gender,4039,88234,43.691,undirected,2,2,1532,2423,8.462,0.24875,PASS

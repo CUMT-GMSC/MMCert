@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+FB,-,gender,20,40k,0,U-decomp,-,0.289791,0.289791,0.290129,0.277856,0.245604
+FB,-,gender,20,40k,1,U-decomp,-,0.289484,0.289484,0.291426,0.279126,0.249460
+FB,-,gender,20,40k,2,U-decomp,-,0.293034,0.293034,0.293953,0.281600,0.249100
+FB,-,gender,20,40k,3,U-decomp,-,0.295682,0.296635,0.295682,0.283292,0.249454
+FB,-,gender,20,40k,4,U-decomp,-,0.293590,0.294132,0.293590,0.281244,0.249099

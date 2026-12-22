@@ -1,0 +1,14 @@
+# Python 3.12.7; the versions used for the paper.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+highspy==1.14.0
+cvxpy==1.5.4
+ecos==2.0.14
+networkx==3.3
+scikit-learn==1.5.1
+matplotlib==3.9.2
+# Tsang et al.'s code
+numba==0.60.0
+# exp_orchestrate.py; 5.9.0 was used
+psutil>=5.9

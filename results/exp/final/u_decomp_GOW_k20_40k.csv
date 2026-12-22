@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+GOW,-,checkin,20,40k,0,U-decomp,-,0.180446,0.180446,0.180506,0.169159,0.153978
+GOW,-,checkin,20,40k,1,U-decomp,-,0.183807,0.184007,0.183807,0.172356,0.155720
+GOW,-,checkin,20,40k,2,U-decomp,-,0.174637,0.174637,0.178466,0.167182,0.152664
+GOW,-,checkin,20,40k,3,U-decomp,-,0.180601,0.180601,0.181154,0.169786,0.154616
+GOW,-,checkin,20,40k,4,U-decomp,-,0.179594,0.179594,0.181681,0.170296,0.155103

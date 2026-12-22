@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+TWI,-,mature,20,40k,0,U-decomp,-,0.241273,0.241273,0.243601,0.230490,0.195998
+TWI,-,mature,20,40k,1,U-decomp,-,0.246311,0.246668,0.246311,0.233128,0.197825
+TWI,-,mature,20,40k,2,U-decomp,-,0.238549,0.238549,0.242153,0.229082,0.194043
+TWI,-,mature,20,40k,3,U-decomp,-,0.243662,0.243662,0.243923,0.230804,0.195473
+TWI,-,mature,20,40k,4,U-decomp,-,0.241812,0.241812,0.245293,0.232137,0.195848

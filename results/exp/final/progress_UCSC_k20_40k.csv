@@ -1,0 +1,3 @@
+dataset,instance,attribute,k,theta_tag,status,reason,seconds,rows_solutions
+UCSC,-,status,20,40k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h),2573.4,150
+UCSC,-,gender,20,40k,done,,1312.2,160

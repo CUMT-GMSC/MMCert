@@ -1,0 +1,9 @@
+dataset,instance,attribute,k,theta_tag,status,reason,seconds,rows_solutions
+UCSC,-,status,10,4k,done,,454.1,160
+UCSC,-,status,20,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h),537.8,150
+UCSC,-,status,30,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h),676.9,130
+UCSC,-,status,50,4k,done,missing methods: Becker-MWU (failed: timeout after 12.0 h); Fish-myopic (failed: timeout after 12.0 h); Fish-naive-myopic (failed: timeout after 12.0 h); Tsang-authorparams (failed: timeout after 15.3 h),851.1,120
+UCSC,-,gender,10,4k,done,,235.8,160
+UCSC,-,gender,20,4k,done,,288.6,160
+UCSC,-,gender,30,4k,done,,395.6,160
+UCSC,-,gender,50,4k,done,missing methods: Tsang-authorparams (failed: timeout after 14.7 h),597.3,150

@@ -1,0 +1,6 @@
+dataset,instance,attribute,k,theta_tag,run,method,input,U_dual,U_vtx,U_lamhat,U_lamhat_point,G_lamhat_up
+email,-,department,20,40k,0,U-decomp,-,0.448311,0.717612,0.448311,0.432474,0.345898
+email,-,department,20,40k,1,U-decomp,-,0.448990,0.709955,0.448990,0.433141,0.346575
+email,-,department,20,40k,2,U-decomp,-,0.447180,0.713226,0.447180,0.431362,0.344908
+email,-,department,20,40k,3,U-decomp,-,0.446457,0.714088,0.446457,0.430653,0.345403
+email,-,department,20,40k,4,U-decomp,-,0.444927,0.713555,0.444927,0.429150,0.345036

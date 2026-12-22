@@ -1,0 +1,7 @@
+dataset,instance,attribute,n,m,sec_load,sec_sampling,sec_index,sec_U_vtx,sec_MD,sec_U_lamhat,sec_L_one,sec_LS_one,sec_certificate_total,U_dual,L_RIS,machine
+AVC,spa_500_0,gender,500,2,0.09,1.42,0.06,0.01,0.37,0.01,0.00,0.20,1.87,0.426606,0.245165,"Intel64 Family 6 Model 165 Stepping 2, GenuineIntel; 4 cores / 8 threads; 15.8 GB RAM; Windows-11-10.0.26200-SP0; Python 3.12.7"
+email,-,department,1005,18,0.09,108.63,1.54,2.07,9.98,0.13,0.00,2.02,122.35,0.486846,0.263417,
+pubmed,-,class,19717,3,0.59,1.91,0.11,0.02,0.34,0.00,0.00,0.45,2.38,0.102852,0.034147,
+lastfm,-,country,7624,17,0.13,29.36,0.88,0.42,3.13,0.03,0.00,1.96,33.82,0.203338,0.038459,
+GOW,-,checkin,196591,2,6.08,46.88,0.50,0.13,3.31,0.05,0.00,0.52,50.87,0.201958,0.119133,
+TWI,-,mature,168114,2,8.71,729.71,0.83,0.15,4.60,0.08,0.00,0.45,735.37,0.270432,0.148439,
