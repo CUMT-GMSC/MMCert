@@ -1,4 +1,4 @@
-# MMCert: experiment code
+# MMCert
 
 This repository holds the experiments of the MMCert paper on certificates for maximin group-fair influence maximization: the code, the raw results and the script that builds every table and figure from them.
 
