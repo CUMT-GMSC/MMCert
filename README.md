@@ -1,6 +1,6 @@
 # MMCert
 
-This repository holds the experiments of the MMCert paper on certificates for maximin group-fair influence maximization: the code, the raw results and the script that builds every table and figure from them.
+This repository holds the experiments of the paper *A Posteriori Certification and Gap Diagnosis for Maximin Fair Influence Maximization* (MMCert): the code, the raw results and the script that builds every table and figure from them.
 
 [中文说明](README_zh.md)
 
